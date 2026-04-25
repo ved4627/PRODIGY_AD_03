@@ -74,7 +74,7 @@ public class MainActivity extends AppCompatActivity {
                 lapTextView.setTextColor(Color.WHITE);
                 lapTextView.setTextSize(20);
                 lapTextView.setPadding(0, 10, 0, 10);
-                lapsContainer.addView(lapTextView, 0); // Adds new lap at the top
+                lapsContainer.addView(lapTextView, 0);
                 lapCount++;
             }
         });
